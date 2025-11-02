@@ -1,0 +1,5 @@
+#nav{
+    height:48px;
+    width: 400px;
+    background-color: aquamarine;
+}
